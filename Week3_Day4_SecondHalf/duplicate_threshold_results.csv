@@ -1,0 +1,4 @@
+threshold,flagged_pairs,true_positives,precision,recall
+80,9,6,0.67,1.0
+85,6,4,0.67,0.67
+90,2,2,1.0,0.33

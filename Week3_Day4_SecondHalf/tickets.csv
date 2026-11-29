@@ -1,0 +1,41 @@
+text,label
+I was charged twice for my monthly subscription,Billing
+Please send me the invoice for March,Billing
+My refund has not reached my bank account yet,Billing
+The amount on my bill is higher than the plan price,Billing
+How can I change my payment method to a new credit card?,Billing
+I need a GST invoice with my company details,Billing
+Payment failed but money was deducted from my account,Billing
+Why was I charged a late fee on my bill?,Billing
+Please cancel auto-renewal and refund this month's charge,Billing
+The discount coupon was not applied to my invoice,Billing
+I want to upgrade my plan and pay the difference,Billing
+Can you share the payment receipt for last order?,Billing
+Wrong tax amount shown on the invoice,Billing
+My card was billed after I cancelled the plan,Billing
+The app crashes every time I open the dashboard,Technical
+Page keeps loading and shows error 500,Technical
+"I cannot upload files, the upload bar gets stuck",Technical
+The mobile app is very slow after the latest update,Technical
+Export to Excel button does nothing,Technical
+Getting a timeout error when I sync my data,Technical
+The report shows blank charts in Chrome,Technical
+API returns 403 error for valid requests,Technical
+Notifications are not working on Android,Technical
+The website is not loading on my browser,Technical
+Bug: search returns no results even for existing items,Technical
+Screen freezes when I try to print the report,Technical
+Integration with the calendar stopped syncing,Technical
+I forgot my password and cannot sign in,Account
+Please change the email address on my account,Account
+How do I add a new user to my team account?,Account
+My account is locked after too many login attempts,Account
+I want to delete my account and all my data,Account
+Please update the phone number linked to my profile,Account
+How can I enable two-factor authentication?,Account
+I did not receive the verification email to activate my account,Account
+Change the account owner to my colleague,Account
+Unable to log in with my new password,Account
+I want to rename my company profile,Account
+Please remove a user who left the team,Account
+How do I switch my login to Google sign-in?,Account
